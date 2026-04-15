@@ -1,0 +1,12 @@
+allowBuilds:
+  '@prisma/client': true
+  '@prisma/engines': true
+  a: true
+  i: true
+  m: true
+  p: true
+  prisma: true
+  r: true
+  s: true
+  sharp: true
+  unrs-resolver: true
